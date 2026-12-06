@@ -1,14 +1,14 @@
 {
   "generation": 2,
   "parent_id": "4a7949cd3a763d12",
-  "dna_hash": "a266f677b307bd1e",
-  "mutation_count": 66,
+  "dna_hash": "940a95fc463cac2f",
+  "mutation_count": 67,
   "birth_timestamp": 271113,
   "traits": {
     "body_color": {
-      "value": "gray",
+      "value": "beige",
       "rarity": "common",
-      "gene_sequence": "7801d458"
+      "gene_sequence": "8fecf206"
     },
     "face_expression": {
       "value": "cool",
