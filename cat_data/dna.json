@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "4a7949cd3a763d12",
-  "dna_hash": "f850a5f522f91679",
-  "mutation_count": 74,
+  "dna_hash": "ffa1f6265219c145",
+  "mutation_count": 76,
   "birth_timestamp": 271113,
   "traits": {
     "body_color": {
@@ -21,14 +21,14 @@
       "gene_sequence": "eef7e9dc"
     },
     "pattern": {
-      "value": "spots",
+      "value": "stripes",
       "rarity": "common",
-      "gene_sequence": "e7bbc10d"
+      "gene_sequence": "49a1b947"
     },
     "background": {
-      "value": "white",
+      "value": "green_grass",
       "rarity": "common",
-      "gene_sequence": "b91761d7"
+      "gene_sequence": "976ee2e9"
     },
     "special": {
       "value": "transcendent",
