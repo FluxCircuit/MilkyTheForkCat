@@ -6591,6 +6591,22 @@
         "special": "particles"
       },
       "story": "Your cat rested today. No visible changes."
+    },
+    {
+      "timestamp": "2027-01-01T05:45:41.795658",
+      "dna_hash": "bfcfc5b63750179f",
+      "generation": 2,
+      "mutation_count": 90,
+      "rarity_score": 11.666666666666666,
+      "traits": {
+        "body_color": "tan",
+        "face_expression": "sleepy",
+        "accessory": "bandana",
+        "pattern": "solid",
+        "background": "blue_sky",
+        "special": "glow"
+      },
+      "story": "Your cat evolved! Changes: special: particles \u2192 glow"
     }
   ]
 }
